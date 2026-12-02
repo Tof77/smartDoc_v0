@@ -157,13 +157,6 @@
                             <keyword/>
                         </keywords>
                     </topicmeta>
-                    <keydef keys="document.product.0.product_description.product_type.0">
-                        <topicmeta>
-                            <keywords>
-                                <keyword>Rigid panel</keyword>
-                            </keywords>
-                        </topicmeta>
-                    </keydef>
                 </keydef>
                 <keydef keys="document.product.0.product_description.dimensions">
                     <topicmeta>
@@ -206,6 +199,13 @@
                             </keywords>
                         </topicmeta>
                     </keydef>
+                </keydef>
+                <keydef keys="document.product.0.product_description.edge_finishing">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
                 </keydef>
                 <keydef keys="document.product.0.product_description.color">
                     <topicmeta>
@@ -300,10 +300,17 @@
                     <keydef keys="document.product.0.product_description.product_composition_pictures.0.image">
                         <topicmeta>
                             <keywords>
-                                <keyword>https://app-bw-butgb.azurewebsites.net/Finishing/Insulation materials/ATG H706/img/Kooltherm_K3-Composition.png</keyword>
+                                <keyword>img/Kooltherm_K3-Composition.png</keyword>
                             </keywords>
                         </topicmeta>
                     </keydef>
+                </keydef>
+                <keydef keys="document.product.0.product_description.product_application">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
                 </keydef>
             </keydef>
             <keydef keys="document.product.0.fabrication_process">
@@ -374,6 +381,27 @@
                             </keywords>
                         </topicmeta>
                     </keydef>
+                </keydef>
+            </keydef>
+            <keydef keys="document.product.0.manufacturing_and_sales">
+                <topicmeta>
+                    <keywords>
+                        <keyword/>
+                    </keywords>
+                </topicmeta>
+                <keydef keys="document.product.0.manufacturing_and_sales.manufacturer">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
+                </keydef>
+                <keydef keys="document.product.0.manufacturing_and_sales.reseller">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
                 </keydef>
             </keydef>
             <keydef keys="document.product.0.properties">
@@ -1853,27 +1881,6 @@
                     </keydef>
                 </keydef>
             </keydef>
-            <keydef keys="document.product.0.manufacturing_and_sales">
-                <topicmeta>
-                    <keywords>
-                        <keyword/>
-                    </keywords>
-                </topicmeta>
-                <keydef keys="document.product.0.manufacturing_and_sales.manufacturer">
-                    <topicmeta>
-                        <keywords>
-                            <keyword/>
-                        </keywords>
-                    </topicmeta>
-                </keydef>
-                <keydef keys="document.product.0.manufacturing_and_sales.reseller">
-                    <topicmeta>
-                        <keywords>
-                            <keyword/>
-                        </keywords>
-                    </topicmeta>
-                </keydef>
-            </keydef>
             <keydef keys="document.product.1.product_description">
                 <topicmeta>
                     <keywords>
@@ -1900,13 +1907,6 @@
                             <keyword/>
                         </keywords>
                     </topicmeta>
-                    <keydef keys="document.product.1.product_description.product_type.0">
-                        <topicmeta>
-                            <keywords>
-                                <keyword>Rigid panel</keyword>
-                            </keywords>
-                        </topicmeta>
-                    </keydef>
                 </keydef>
                 <keydef keys="document.product.1.product_description.dimensions">
                     <topicmeta>
@@ -2160,6 +2160,13 @@
                         </topicmeta>
                     </keydef>
                 </keydef>
+                <keydef keys="document.product.1.product_description.edge_finishing">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
+                </keydef>
                 <keydef keys="document.product.1.product_description.color">
                     <topicmeta>
                         <keywords>
@@ -2250,13 +2257,27 @@
                             <keyword/>
                         </keywords>
                     </topicmeta>
-                    <keydef keys="document.product.1.product_description.product_composition_pictures.0.file" xlink:href="document.product.1.product_description.product_composition_pictures.0.file">
+                    <keydef keys="document.product.1.product_description.product_composition_pictures.0.image">
                         <topicmeta>
                             <keywords>
-                                <keyword/>
+                                <keyword>img/Kooltherm_K8_D-Composition.png</keyword>
                             </keywords>
                         </topicmeta>
                     </keydef>
+                    <keydef keys="document.product.1.product_description.product_composition_pictures.0.file">
+                        <topicmeta>
+                            <keywords>
+                                <keyword></keyword>
+                            </keywords>
+                        </topicmeta>
+                    </keydef>
+                </keydef>
+                <keydef keys="document.product.1.product_description.product_application">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
                 </keydef>
             </keydef>
             <keydef keys="document.product.1.fabrication_process">
@@ -2327,6 +2348,48 @@
                             </keywords>
                         </topicmeta>
                     </keydef>
+                </keydef>
+            </keydef>
+            <keydef keys="document.product.1.manufacturing_and_sales">
+                <topicmeta>
+                    <keywords>
+                        <keyword/>
+                    </keywords>
+                </topicmeta>
+                <keydef keys="document.product.1.manufacturing_and_sales.manufacturer">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
+                    <keydef keys="document.product.1.manufacturing_and_sales.manufacturer.0.name">
+                        <topicmeta>
+                            <keywords>
+                                <keyword>Kingspan Insulation bv</keyword>
+                            </keywords>
+                        </topicmeta>
+                    </keydef>
+                    <keydef keys="document.product.1.manufacturing_and_sales.manufacturer.0.city">
+                        <topicmeta>
+                            <keywords>
+                                <keyword>Tiel</keyword>
+                            </keywords>
+                        </topicmeta>
+                    </keydef>
+                    <keydef keys="document.product.1.manufacturing_and_sales.manufacturer.0.country">
+                        <topicmeta>
+                            <keywords>
+                                <keyword>Netherlands</keyword>
+                            </keywords>
+                        </topicmeta>
+                    </keydef>
+                </keydef>
+                <keydef keys="document.product.1.manufacturing_and_sales.reseller">
+                    <topicmeta>
+                        <keywords>
+                            <keyword/>
+                        </keywords>
+                    </topicmeta>
                 </keydef>
             </keydef>
             <keydef keys="document.product.1.properties">
@@ -3069,48 +3132,6 @@
                             </keywords>
                         </topicmeta>
                     </keydef>
-                </keydef>
-            </keydef>
-            <keydef keys="document.product.1.manufacturing_and_sales">
-                <topicmeta>
-                    <keywords>
-                        <keyword/>
-                    </keywords>
-                </topicmeta>
-                <keydef keys="document.product.1.manufacturing_and_sales.manufacturer">
-                    <topicmeta>
-                        <keywords>
-                            <keyword/>
-                        </keywords>
-                    </topicmeta>
-                    <keydef keys="document.product.1.manufacturing_and_sales.manufacturer.0.name">
-                        <topicmeta>
-                            <keywords>
-                                <keyword>Kingspan Insulation bv</keyword>
-                            </keywords>
-                        </topicmeta>
-                    </keydef>
-                    <keydef keys="document.product.1.manufacturing_and_sales.manufacturer.0.city">
-                        <topicmeta>
-                            <keywords>
-                                <keyword>Tiel</keyword>
-                            </keywords>
-                        </topicmeta>
-                    </keydef>
-                    <keydef keys="document.product.1.manufacturing_and_sales.manufacturer.0.country">
-                        <topicmeta>
-                            <keywords>
-                                <keyword>Netherlands</keyword>
-                            </keywords>
-                        </topicmeta>
-                    </keydef>
-                </keydef>
-                <keydef keys="document.product.1.manufacturing_and_sales.reseller">
-                    <topicmeta>
-                        <keywords>
-                            <keyword/>
-                        </keywords>
-                    </topicmeta>
                 </keydef>
             </keydef>
         </keydef>
