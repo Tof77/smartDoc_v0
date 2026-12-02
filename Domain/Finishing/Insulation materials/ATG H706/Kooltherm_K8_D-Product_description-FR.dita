@@ -7,7 +7,7 @@
         <section id="general_info">
             <title>Informations generales</title>
             <p><b>Materiau :</b> PF</p>
-            <p><b>Type de produit :</b> Rigid panel</p>
+            
             
             <p><b>Finition face superieure :</b> Feuille en aluminium composite micro-perforée</p>
             <p><b>Finition face inferieure :</b> Feuille en aluminium composite micro-perforée</p>
@@ -157,6 +157,12 @@
             </tgroup>
         </table>
 
+        <section id="composition">
+            <title>Composition du produit</title>
+            <fig id="composition_0">
+                <image href="img/Kooltherm_K8_D-Composition.png" placement="break"/>
+            </fig>
+        </section>
         <section id="fabrication">
             <title>Processus de fabrication</title>
             <p>La mousse Résol est obtenue est obtenue par expansion au moyen d&apos;un agent gonflant sans CFK (LBL-2 et pentane)</p>
