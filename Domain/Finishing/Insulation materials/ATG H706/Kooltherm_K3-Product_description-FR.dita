@@ -7,7 +7,7 @@
         <section id="general_info">
             <title>Informations generales</title>
             <p><b>Materiau :</b> PF</p>
-            <p><b>Type de produit :</b> Rigid panel</p>
+            
             
             <p><b>Finition face superieure :</b> Voile de verre blanc vif (70 g/m²)</p>
             <p><b>Finition face inferieure :</b> Voile de verre blanc vif (70 g/m²)</p>
@@ -216,7 +216,7 @@
         <section id="composition">
             <title>Composition du produit</title>
             <fig id="composition_0">
-                <image href="https://app-bw-butgb.azurewebsites.net/Finishing/Insulation materials/ATG H706/img/Kooltherm_K3-Composition.png" placement="break"/>
+                <image href="img/Kooltherm_K3-Composition.png" placement="break"/>
             </fig>
         </section>
         
